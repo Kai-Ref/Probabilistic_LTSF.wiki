@@ -9,7 +9,7 @@
 
 ## Jupyter Live Session
 * salloc
-* `conda activate jupyterlab`
+* `conda activate probts`
 * `jupyter lab --port 9100 --ip 0.0.0.0 --no-browser` or `jupyter lab --port 9100 --ip 0.0.0.0`
 
 **general commands:**
