@@ -1,2 +1,2 @@
-- Slurm
+- Slurm[Slurm]
 - DWS Server
