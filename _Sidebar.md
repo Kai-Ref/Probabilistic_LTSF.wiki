@@ -1,2 +1,2 @@
-- Slurm[Slurm]
+- [Slurm](https://github.com/Kai-Ref/Probabilistic_LTSF/wiki/Slurm)
 - DWS Server
